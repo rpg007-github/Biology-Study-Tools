@@ -10,11 +10,10 @@ var GA_ID = "G-3QRN991MZ7";
   window.gtag = function () { dataLayer.push(arguments); };
   gtag("js", new Date());
   gtag("config", GA_ID);
-  var m = document.querySelector('meta[name="course"]');
-  var course = m ? m.content : "home";
+  function course() { var m = document.querySelector('meta[name="course"]'); return m ? m.content : "home"; }
   function q() { var x = /^#q(\d+)$/.exec(location.hash); return x ? +x[1] : null; }
   var last = null;
-  function opened() { var n = q(); if (n && n !== last) { last = n; gtag("event", "question_open", { course: course, question: n }); } }
+  function opened() { var n = q(); if (n && n !== last) { last = n; gtag("event", "question_open", { course: course(), question: n }); } }
   var rs = history.replaceState;
   history.replaceState = function () { var r = rs.apply(history, arguments); opened(); return r; };
   window.addEventListener("hashchange", opened);
@@ -22,6 +21,6 @@ var GA_ID = "G-3QRN991MZ7";
   /* counts finished questions; never sends anything a student typed */
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("[data-finish]");
-    if (b) gtag("event", "question_finished", { course: course, question: q() });
+    if (b) gtag("event", "question_finished", { course: course(), question: q() });
   });
 })();
