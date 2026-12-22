@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Tools for Biology Majors</title>
+<meta name="description" content="Free study tools from Professor Guttmann: 100 deconstructed questions for each core biology course and the science prerequisites for medical and health professional school.">
+<script src="analytics.js"></script>
+<meta name="course" content="home">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf5);--soft:light-dark(#4a5163,#a9b0c3);--zone:light-dark(#eef2ff,#141a2e);--line:light-dark(#d5dbef,#28304a);--cob:light-dark(#1240e0,#7d9bff);--cobfill:#1240e0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.15;margin:0}
+a{color:var(--cob)}
+:focus-visible{outline:3px solid var(--cob);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.strip{background:var(--cobfill);color:#fff;padding:40px 0 36px}
+.strip h1{font-size:clamp(32px,6vw,54px);font-weight:700}
+.strip p{margin:12px 0 0;max-width:62ch;color:#dfe6ff;font-size:18px}
+main{padding:30px 0 20px}
+h2{font-size:clamp(22px,3vw,28px);font-weight:600;margin:34px 0 6px}
+.sub{color:var(--soft);margin:0 0 14px;max-width:70ch}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;list-style:none;padding:0;margin:14px 0 0;counter-reset:s}
+.how li{background:var(--zone);border:1.5px solid var(--line);border-radius:14px;padding:18px 18px 16px;counter-increment:s}
+.how li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--cobfill);color:#fff;font-weight:700;margin-bottom:8px}
+.how b{display:block;font-size:18px;margin-bottom:4px}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.course{display:flex;flex-direction:column;gap:6px;height:100%;padding:18px 18px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--zone);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.course:hover{border-color:var(--cob);transform:translateY(-2px)}
+.course .t{font-size:20px;font-weight:650;color:var(--cob)}
+.course .b{color:var(--ink);font-size:15.5px;flex:1}
+.course .n{color:var(--soft);font-size:13.5px}
+footer{border-top:1.5px solid var(--line);margin-top:40px;padding:22px 0 34px;color:var(--soft);font-size:14px}
+footer p{margin:6px 0;max-width:80ch}
+@media (prefers-reduced-motion:reduce){.course{transition:none}.course:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="strip"><div class="wrap">
+<h1>Study Tools for Biology Majors</h1>
+<p>Each course has 100 exam style questions that climb from the big picture to hard cases. You answer first. If your answer falls short, you take the question apart one step at a time until you reach something you already know, then build the answer back up.</p>
+</div></header>
+<main class="wrap">
+<h2>How it works</h2>
+<ol class="how">
+<li><b>Answer it first</b>Write your full answer the way you would on an exam, before looking at anything.</li>
+<li><b>Check it</b>Compare your answer with the optimal answer. If yours holds up, move on.</li>
+<li><b>Take it apart</b>If it falls short, open the steps one at a time. Each step is a question you ask yourself, and you write an answer before you check it.</li>
+<li><b>Build it back up</b>Rewrite the full answer with what you rebuilt, then compare it with the optimal answer.</li>
+</ol>
+
+<h2>Biology major courses</h2>
+<p class="sub">The core courses of a biology degree, in roughly the order most students take them.</p>
+<ul class="courses">
+<li><a class="course" href="biology-1/"><span class="t">Biology I</span><span class="b">Cells, molecules, energy, DNA and how life works at the smallest scale.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="biology-2/"><span class="t">Biology II</span><span class="b">Evolution, diversity, plants, animals and ecosystems.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="cell-biology/"><span class="t">Cell Biology</span><span class="b">Membranes, organelles, signaling, the cytoskeleton and the cell cycle.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="genetics/"><span class="t">Genetics</span><span class="b">Inheritance, mapping, population genetics and genetic disease.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="molecular-biology/"><span class="t">Molecular Biology</span><span class="b">Replication, transcription, translation, regulation and lab methods.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="biochemistry/"><span class="t">Biochemistry</span><span class="b">Proteins, enzymes, metabolism and following the electrons.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="microbiology/"><span class="t">Microbiology</span><span class="b">Bacteria, viruses, infection, immunity and how we fight microbes.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="physiology/"><span class="t">Physiology</span><span class="b">How the body’s systems work together, and what happens when they fail.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="immunology/"><span class="t">Immunology</span><span class="b">Innate and adaptive immunity, vaccines, allergy and autoimmunity.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="ecology-evolution/"><span class="t">Ecology and Evolution</span><span class="b">Populations, selection, species interactions, ecosystems and conservation.</span><span class="n">100 questions</span></a></li>
+</ul>
+
+<h2>Science prerequisites for health professions</h2>
+<p class="sub">Conceptual questions for the chemistry and physics that medical, dental, pharmacy and other health professional programs expect. These are about reasoning, not problem sets.</p>
+<ul class="courses">
+<li><a class="course" href="general-chemistry/"><span class="t">General Chemistry</span><span class="b">Bonding, water, energy, equilibrium, acids and bases, and redox.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="organic-chemistry/"><span class="t">Organic Chemistry</span><span class="b">Mechanisms, stereochemistry and carbonyl chemistry, with structure drawings.</span><span class="n">100 questions</span></a></li>
+<li><a class="course" href="physics/"><span class="t">Physics</span><span class="b">Forces, energy, fluids, waves, optics and circuits in the body, with diagrams.</span><span class="n">100 questions</span></a></li>
+</ul>
+</main>
+<footer><div class="wrap">
+<p>These are free study tools for learning and practice, not for completing graded work, and they say nothing about what will be on any exam.</p>
+<p>The content is AI assisted and may contain errors. Check it against your textbook and your instructor. Disease connections are for learning only; nothing here is medical advice.</p>
+<p>Your answers stay on your own device and are never sent anywhere. This site uses Google Analytics to count visits and which questions are opened. It collects no names and nothing you type.</p>
+<p>Professor Guttmann</p>
+</div></footer>
+</body>
+</html>
