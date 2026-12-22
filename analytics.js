@@ -1,5 +1,5 @@
 /* Google Analytics for the study tools. Put your measurement ID below (it starts with G). */
-var GA_ID = "G-XXXXXXXXXX";
+var GA_ID = "G-3QRN991MZ7";
 (function () {
   if (!GA_ID || GA_ID.indexOf("XXXX") > 0) return; /* not set up yet: send nothing */
   var s = document.createElement("script");
