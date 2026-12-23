@@ -1,4 +1,4 @@
-# Study Tools for Biology Majors
+# Study Tools for Student
 
 Free study tools from Professor Guttmann. Each course has 100 exam style questions that climb from the big picture to hard cases. Students answer first, and if the answer falls short, they take the question apart one step at a time and build it back up.
 
